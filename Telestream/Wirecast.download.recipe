@@ -18,36 +18,10 @@
 		<dict>
 			<key>Arguments</key>
 			<dict>
-				<key>re_pattern</key>
-				<string>window\.location = '(.*)'</string>
-				<key>result_output_var_name</key>
-				<string>discovery_url_stub</string>
-				<key>url</key>
-				<string>https://www.telestream.net/update-check/wirecast/update.htm</string>
-			</dict>
-			<key>Processor</key>
-			<string>URLTextSearcher</string>
-		</dict>
-		<dict>
-			<key>Arguments</key>
-			<dict>
-				<key>re_pattern</key>
-				<string>window\.location\.replace\("(.*\.dmg)"\);</string>
-				<key>result_output_var_name</key>
-				<string>download_url</string>
-				<key>url</key>
-				<string>https://www.telestream.net%discovery_url_stub%</string>
-			</dict>
-			<key>Processor</key>
-			<string>URLTextSearcher</string>
-		</dict>
-		<dict>
-			<key>Arguments</key>
-			<dict>
 				<key>filename</key>
 				<string>Wirecast.dmg</string>
 				<key>url</key>
-				<string>%download_url%</string>
+				<string>https://www.wirecast.io/download/latest/wirecast/mac/</string>
 			</dict>
 			<key>Processor</key>
 			<string>URLDownloader</string>
